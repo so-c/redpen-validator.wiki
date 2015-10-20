@@ -1,3 +1,3 @@
 Welcome to the redpen-validator wiki!
 
-[References]
+[References](https://github.com/so-c/redpen-validator/wiki/References)
