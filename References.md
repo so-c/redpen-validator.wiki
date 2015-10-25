@@ -1,2 +1,3 @@
 - [漢字とひらがなを使い分ける（文章を書く心がけ）｜結城浩｜note](https://note.mu/hyuki/n/n32a29ee2fad6)
 - [実践テクニカルライティングセミナー－マニュアル作成の進め方とわかりやすいマニュアルのポイント－](http://www.yamanouchi-yri.com/yrihp/techwrt-2-4s/t-2-4s01f.htm)
+- [文化庁 | 国語施策・日本語教育 | 国語施策情報 | 内閣告示・内閣訓令 | 常用漢字表（平成22年内閣告示第2号）](http://kokugo.bunka.go.jp/kokugo_nihongo/joho/kijun/naikaku/kanji/)
