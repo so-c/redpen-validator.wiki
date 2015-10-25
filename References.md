@@ -1,1 +1,2 @@
 - [漢字とひらがなを使い分ける（文章を書く心がけ）｜結城浩｜note](https://note.mu/hyuki/n/n32a29ee2fad6)
+- [実践テクニカルライティングセミナー－マニュアル作成の進め方とわかりやすいマニュアルのポイント－](http://www.yamanouchi-yri.com/yrihp/techwrt-2-4s/t-2-4s01f.htm)
